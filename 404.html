@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Page not found</title>
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>
+(function () {
+  var old = "/google-calendar-desktop-widget";
+  var p = location.pathname;
+  if (p === old || p.indexOf(old + "/") === 0) {
+    location.replace("https://dayvu.app" + (p.slice(old.length) || "/") + location.search + location.hash);
+  }
+})();
+</script>
+</head>
+<body>
+<p>Page not found. Dayvu is at <a href="https://dayvu.app/">dayvu.app</a>.</p>
+</body>
+</html>
